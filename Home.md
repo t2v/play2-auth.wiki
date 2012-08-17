@@ -1,7 +1,8 @@
+## Play 2.0 Auth Module -- Welcome  
 1. [Introduction](Introduction)
-  1. [Wiki edit policy](Wiki edit policy)
-  1. [Frequently asked questions](FAQ)
-  1. [Support](Support)
+ 1. [Wiki edit policy](Wiki edit policy)
+ 1. [Frequently asked questions](FAQ)
+ 1. [Support](Support)
 1. [Installation](Installation)
 1. [Basic usage](Basic usage)
 1. Advanced usage
