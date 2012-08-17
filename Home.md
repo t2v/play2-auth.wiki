@@ -1,0 +1,1 @@
+Welcome to the play20-auth wiki!
