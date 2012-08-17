@@ -19,3 +19,7 @@ trait AuthConfigImpl extends AuthConfig {
 
 }
 ```
+
+You could also store the session data in a Relational Database by overriding the resolver.
+
+Note: `CookieRelationResolver` doesn't support session timeout.
