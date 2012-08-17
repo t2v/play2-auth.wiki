@@ -6,7 +6,7 @@
 1. [Installation](https://github.com/t2v/play20-auth/wiki/Installation)
 1. [Basic usage](https://github.com/t2v/play20-auth/wiki/Basic usage)
 1. Advanced usage
- 1. [Request parameters](https://github.com/t2v/play20-auth/wiki/Advanced usage: request parameters)
+ 1. [Request parameters](https://github.com/t2v/play20-auth/wiki/Advanced-usage:-----request-parameters)
  1. [Return to requested page after login](https://github.com/t2v/play20-auth/wiki/Advanced usage: return to requested page after login)
  1. [Detect if user is logged in](https://github.com/t2v/play20-auth/wiki/Advanced usage: Detect if user is logged in)
  1. [Action composition](https://github.com/t2v/play20-auth/wiki/Advanced: Action composition)
