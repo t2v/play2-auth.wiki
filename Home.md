@@ -8,6 +8,6 @@
 1. [Advanced: Validate token](Advanced: Validate token)
 1. [Advanced: Pjax](Advanced: Pjax)
 1. [Notes: Pure Stateless vs Stateful implementation](Notes: Pure Stateless vs Stateful implementation)
-1. [How to run to sample application](How to run to sample application)
+1. [How to run to sample application](How to run the sample application)
 1. [Cache & distributed servers](Cache & distributed servers)
 1. [Licence](Licence)
