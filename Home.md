@@ -13,6 +13,6 @@
  1. [Validate token](https://github.com/t2v/play20-auth/wiki/Advanced: Validate token)
  1. [Pjax](https://github.com/t2v/play20-auth/wiki/Advanced: Pjax)
 1. [Notes: Pure Stateless vs Stateful implementation](https://github.com/t2v/play20-auth/wiki/Notes: Pure Stateless vs Stateful implementation)
-1. [How to run to sample application](https://github.com/t2v/play20-auth/wiki/How to run the sample application)
+1. [How to run to sample application](https://github.com/t2v/play20-auth/wiki/How-to-run-to-sample-application)
 1. [Cache & distributed servers](https://github.com/t2v/play20-auth/wiki/Cache & distributed servers)
 1. [Licence](https://github.com/t2v/play20-auth/wiki/Licence)
