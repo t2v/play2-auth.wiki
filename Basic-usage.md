@@ -50,21 +50,29 @@ Usage
        * Where to redirect the user after a successful login.
        */
       def loginSucceeded[A](request: Request[A]): PlainResult = Redirect(routes.Message.main)
+      // after 0.4-SNAPSHOT
+      // def loginSucceeded(request: RequestHeader): PlainResult = Redirect(routes.Message.main)
     
       /**
        * Where to redirect the user after logging out
        */
       def logoutSucceeded[A](request: Request[A]): PlainResult = Redirect(routes.Application.login)
+      // after 0.4-SNAPSHOT
+      // def logoutSucceeded(request: RequestHeader): PlainResult = Redirect(routes.Application.login)
     
       /**
        * If the user is not logged in and tries to access a protected resource then redirct them as follows:
        */
       def authenticationFailed[A](request: Request[A]): PlainResult = Redirect(routes.Application.login)
+      // after 0.4-SNAPSHOT
+      // def authenticationFailed(request: RequestHeader): PlainResult = Redirect(routes.Application.login)
     
       /**
        * If authorization failed (usually incorrect password) redirect the user as follows:
        */
       def authorizationFailed[A](request: Request[A]): PlainResult = Forbidden("no permission")
+      // after 0.4-SNAPSHOT
+      // def authorizationFailed(request: RequestHeader): PlainResult = Forbidden("no permission")
     
       /**
        * A function that determines what `Authority` a user has.
