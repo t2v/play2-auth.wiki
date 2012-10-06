@@ -15,5 +15,5 @@
 1. [Notes: Pure Stateless vs Stateful implementation](https://github.com/t2v/play20-auth/wiki/Notes: Pure Stateless vs Stateful implementation)
 1. [How to run to sample application](https://github.com/t2v/play20-auth/wiki/How-to-run-to-sample-application)
 1. [Cache & distributed servers](https://github.com/t2v/play20-auth/wiki/Cache & distributed servers)
-1. [How to use in Play2.1-SNAPSHOT]
+1. [How to use in Play2.1-SNAPSHOT](https://github.com/t2v/play20-auth/wiki/How-to-use-in-Play2.1-SNAPSHOT)
 1. [Licence](https://github.com/t2v/play20-auth/wiki/Licence)
