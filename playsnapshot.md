@@ -1,5 +1,4 @@
-How to use in Play2.1 SNAPSHOT
--------------------------------
+# How to use in Play2.1 SNAPSHOT
 
 1. Adding `dependsOn` method into your Build.scala as follows.
 
