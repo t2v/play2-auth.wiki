@@ -1,4 +1,4 @@
-# How to use in Play2.1 SNAPSHOT
+# play2.1-snapshot
 
 1. Adding `dependsOn` method into your Build.scala as follows.
 
