@@ -5,6 +5,7 @@ Pull Request
 - [seratch](https://github.com/seratch)
 - [teamon](https://github.com/teamon)
 - [tisoft](https://github.com/tisoft)
+- [CodeBlock](https://github.com/CodeBlock)
 
 Issue Report or Feedback
 ------------------------
@@ -15,4 +16,3 @@ Issue Report or Feedback
 - [Avricot](https://github.com/Avricot)
 - [Ciantic](https://github.com/Ciantic)
 - [soldiermoth](https://github.com/soldiermoth)
-
