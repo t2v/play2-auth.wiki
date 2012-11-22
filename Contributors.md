@@ -1,3 +1,5 @@
+Thanks a lot !!!!!!
+
 Pull Request
 -----------------------
 
@@ -6,6 +8,10 @@ Pull Request
 - [teamon](https://github.com/teamon)
 - [tisoft](https://github.com/tisoft)
 - [CodeBlock](https://github.com/CodeBlock)
+- [tl1](https://github.com/tl1)
+- [pedrofurla](https://github.com/pedrofurla)
+- [mccormicka](https://github.com/mccormicka)
+- [kipsigman](https://github.com/kipsigman)
 
 Issue Report or Feedback
 ------------------------
@@ -16,3 +22,5 @@ Issue Report or Feedback
 - [Avricot](https://github.com/Avricot)
 - [Ciantic](https://github.com/Ciantic)
 - [soldiermoth](https://github.com/soldiermoth)
+- [tmyymmt](https://github.com/tmyymmt)
+- [tehshy](https://github.com/tehshy)
