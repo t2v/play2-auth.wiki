@@ -1,4 +1,4 @@
-## Play 2.0 Auth Module -- Welcome  
+## Play 2.x Auth Module -- Welcome  
 1. [[Introduction]]
  1. [[Wiki edit policy]]
  1. [[Frequently asked questions|FAQ]]
@@ -15,6 +15,5 @@
 1. [[Notes: Pure Stateless vs Stateful implementation]]
 1. [[How to run to sample application|How-to-run-to-sample-application]]
 1. [[Cache & distributed servers]]
-1. [[How to use in Play2.1-SNAPSHOT|How-to-use-in-Play2.1-SNAPSHOT]]
 1. [[Contributors]]
 1. [Licence](https://github.com/t2v/play20-auth/wiki/Licence)
