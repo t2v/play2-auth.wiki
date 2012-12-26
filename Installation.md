@@ -7,7 +7,7 @@ Add a dependency declaration into your `Build.scala` or `build.sbt` file:
 
         "jp.t2v" %% "play21.auth" % "0.6"
 
-* __Current snapshot version__
+* __for Play2.0.x__
 
         "jp.t2v" %% "play20.auth" % "0.5"
 
