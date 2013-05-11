@@ -5,6 +5,7 @@
  1. [[Support]]
 1. [[Installation]]
 1. [[Basic usage]]
+1. [[Test]]
 1. Advanced usage
  1. [[Request parameters|Advanced-usage:-----request-parameters]]
  1. [[Return to requested page after login|Advanced usage: return to requested page after login]]
