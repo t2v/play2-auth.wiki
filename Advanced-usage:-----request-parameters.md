@@ -19,15 +19,17 @@ trait AuthConfigImpl extends AuthConfig {
 ```
 
 ```scala
-object Application extends Controller with Auth with AuthConfigImpl {
+object Application extends Controller with AuthElement with AuthConfigImpl {
 
   private def sameAuthor(messageId: Int)(account: Account): Boolean =
     Message.getAuther(messageId) == account
 
-  def edit(messageId: Int) = authorizedAction(sameAuthor(messageId)) { user => request =>
+  def edit(messageId: Int) = StackAction(AuthorityKey -> sameAuthor(messageId)) { implicit request =>
+    val user = loggedIn
     val target = Message.findById(messageId)
     Ok(html.message.edit(messageForm.fill(target)))
   }
 
 }
 ```
+
