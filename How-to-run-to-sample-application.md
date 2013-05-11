@@ -3,7 +3,7 @@
 
 1. `git clone https://github.com/t2v/play20-auth.git`
 1. `cd play20-auth`
-1. `play`
+1. `play "project sample" play`
 1. `run`
 1. access to `http://localhost:9000/` on your browser.
     1. click `Apply this script now!`
