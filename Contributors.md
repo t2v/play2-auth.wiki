@@ -12,6 +12,9 @@ Pull Request
 - [pedrofurla](https://github.com/pedrofurla)
 - [mccormicka](https://github.com/mccormicka)
 - [kipsigman](https://github.com/kipsigman)
+- [pedrofurla](https://github.com/pedrofurla)
+- [custommonkey](https://github.com/custommonkey)
+- [stevegk](https://github.com/stevegk)
 
 Issue Report or Feedback
 ------------------------
@@ -24,3 +27,8 @@ Issue Report or Feedback
 - [soldiermoth](https://github.com/soldiermoth)
 - [tmyymmt](https://github.com/tmyymmt)
 - [tehshy](https://github.com/tehshy)
+- [billyfordon](https://github.com/billyfordon)
+- [misto](https://github.com/misto)
+- [samzilverberg](https://github.com/samzilverberg)
+- [djonmayer](https://github.com/djonmayer)
+- [artemkozlov](https://github.com/artemkozlov)
