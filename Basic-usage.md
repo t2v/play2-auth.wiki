@@ -1,7 +1,4 @@
-Usage
----------------------------------------
-
-1. First create a trait that extends `jp.t2v.lab.play20.auth.AuthConfig` in `app/controllers`.
+1. First create a trait that extends `jp.t2v.lab.play2.auth.AuthConfig` in `app/controllers`.
 
     ```scala
     // Example
@@ -33,7 +30,7 @@ Usage
        * A `ClassManifest` is used to retrieve an id from the Cache API.
        * Use something like this:
        */
-      val idManifest: ClassManifest[Id] = classManifest[Id]
+      val idTag: ClassTag[Id] = classTag[Id]
 
       /**
        * The session timeout in seconds
@@ -78,38 +75,38 @@ Usage
         }
 
       /**
-       * Whether or not to use the secure option in the cookie.
-       * The default is false but I strongly recommend using true in a production.
+       * Whether use the secure option or not use it in the cookie.
+       * However default is false, I strongly recommend using true in a production.
        */
-      override lazy val cookieSecureOption: Boolean = play.api.Play.current.configuration.getBoolean("auth.cookie.secure").getOrElse(false)
+      override lazy val cookieSecureOption: Boolean = play.api.Play.current.configuration.getBoolean("auth.cookie.secure").getOrElse(true)
 
     }
     ```
 
 1. Next create a `Controller` that defines both login and logout actions.
-   This `Controller` mixes in the `jp.t2v.lab.play20.auth.LoginLogout` trait and
+   This `Controller` mixes in the `jp.t2v.lab.play2.auth.LoginLogout` trait and
    the trait that you created in first step.
 
     ```scala
     object Application extends Controller with LoginLogout with AuthConfigImpl {
-    
+
       /** Your application's login form.  Alter it to fit your application */
       val loginForm = Form {
         mapping("email" -> email, "password" -> text)(Account.authenticate)(_.map(u => (u.email, "")))
           .verifying("Invalid email or password", result => result.isDefined)
       }
-    
+
       /** Alter the login page action to suit your application. */
       def login = Action { implicit request =>
         Ok(html.login(loginForm))
       }
-    
-      /** 
+
+      /**
        * Return the `gotoLogoutSucceeded` method's result in the logout action.
        *
-       * Since the `gotoLogoutSucceeded` returns `PlainResult`, 
-       * you can add a procedure like the following.
-       * 
+       * Since the `gotoLogoutSucceeded` returns `Result`,
+       * If you import `jp.t2v.lab.play2.auth._`, you can add a procedure like the following.
+       *
        *   gotoLogoutSucceeded.flashing(
        *     "success" -> "You've been logged out"
        *   )
@@ -118,12 +115,12 @@ Usage
         // do something...
         gotoLogoutSucceeded
       }
-    
+
       /**
        * Return the `gotoLoginSucceeded` method's result in the login action.
-       * 
-       * Since the `gotoLoginSucceeded` returns `PlainResult`, 
-       * you can add a procedure like the `gotoLogoutSucceeded`.
+       *
+       * Since the `gotoLoginSucceeded` returns `Result`,
+       * If you import `jp.t2v.lab.play2.auth._`, you can add a procedure like the `gotoLogoutSucceeded`.
        */
       def authenticate = Action { implicit request =>
         loginForm.bindFromRequest.fold(
@@ -131,41 +128,48 @@ Usage
           user => gotoLoginSucceeded(user.get.id)
         )
       }
-    
+
     }
     ```
 
-1. Lastly, mix `jp.t2v.lab.play20.auth.Auth` trait and the trait that was created in the first step
+1. Lastly, mix `jp.t2v.lab.play2.auth.AuthElement` trait and the trait that was created in the first step
    into your Controllers:
 
     ```scala
-    object Message extends Controller with Auth with AuthConfigImpl {
-    
-      // The `authorizedAction` method
-      //    takes `Authority` as the first argument and
-      //    a function signature `User => Request[AnyContent] => Result` as the second argument and
+    object Message extends Controller with AuthElement with AuthConfigImpl {
+
+      // The `StackAction` method
+      //    takes `(AuthorityKey, Authority)` as the first argument and
+      //    a function signature `RequestWithAttributes[AnyContent] => Result` as the second argument and
       //    returns an `Action`
-    
-      def main = authorizedAction(NormalUser) { user => implicit request =>
+
+      // thw `loggedIn` method
+      //     returns current logged in user
+
+      def main = StackAction(AuthorityKey -> NormalUser) { implicit request =>
+        val user = loggedIn
         val title = "message main"
         Ok(html.message.main(title))
       }
-    
-      def list = authorizedAction(NormalUser) { user => implicit request =>
+
+      def list = StackAction(AuthorityKey -> NormalUser) { implicit request =>
+        val user = loggedIn
         val title = "all messages"
         Ok(html.message.list(title))
       }
-    
-      def detail(id: Int) = authorizedAction(NormalUser) { user => implicit request =>
+
+      def detail(id: Int) = StackAction(AuthorityKey -> NormalUser) { implicit request =>
+        val user = loggedIn
         val title = "messages detail "
         Ok(html.message.detail(title + id))
       }
-    
+
       // Only Administrator can execute this action.
-      def write = authorizedAction(Administrator) { user => implicit request =>
+      def write = StackAction(AuthorityKey -> Administrator) { implicit request =>
+        val user = loggedIn
         val title = "write message"
         Ok(html.message.write(title))
       }
-    
+
     }
     ```
