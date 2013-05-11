@@ -10,13 +10,12 @@ trait AuthConfigImpl extends AuthConfig {
 
   // Other settings are omitted.
 
-  def authenticationFailed(request: RequestHeader): PlainResult = 
+  def authenticationFailed(request: RequestHeader): Result =
     Redirect(routes.Application.login).withSession("access_uri" -> request.uri)
 
-  def loginSucceeded(request: RequestHeader): PlainResult = {
+  def loginSucceeded(request: RequestHeader): Result = {
     val uri = request.session.get("access_uri").getOrElse(routes.Message.main.url.toString)
-    request.session - "access_uri"
-    Redirect(uri)
+    Redirect(uri).withSession(request.session - "access_uri")
   }
 
 }
