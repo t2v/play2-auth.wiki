@@ -1,6 +1,3 @@
-Installation
----------------------------------------
-
 Add a dependency declaration into your `Build.scala` or `build.sbt` file:
 
 * __for Play2.1.x__
