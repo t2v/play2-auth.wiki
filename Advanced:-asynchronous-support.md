@@ -31,12 +31,12 @@ trait Messages extends Controller with AsyncAuth with AuthConfigImpl {
 
   import scala.concurrent.ExecutionContext.Implicits.global
 
-  def main = authorizedAction(NormalUser) { user => implicit request =>
+  def main = authorizedAction(NormalUser) { user => request =>
     val title = "message main"
     Ok(html.message.main(title))
   }
 
-  def list = authorizedAction(NormalUser) { user => implicit request =>
+  def list = authorizedAction(NormalUser) { user => request =>
     val title = "all messages"
     Ok(html.message.list(title))
   }
