@@ -17,8 +17,6 @@ trait AuthConfigImpl extends AuthConfig {
 }
 ```
 
-That's all!
-
 `AuthElement` trait use the `resolveUserAsync` method always.
 
 
