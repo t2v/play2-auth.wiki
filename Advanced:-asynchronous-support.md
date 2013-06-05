@@ -17,6 +17,8 @@ trait AuthConfigImpl extends AuthConfig {
 }
 ```
 
+That's it. No big deal.
+
 `AuthElement` trait use the `resolveUserAsync` method always.
 
 
@@ -41,5 +43,4 @@ trait Messages extends Controller with AsyncAuth with AuthConfigImpl {
 
 }
 ```
-
 
