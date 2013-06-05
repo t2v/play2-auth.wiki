@@ -12,6 +12,7 @@
  1. [[Detect if user is logged in|Advanced usage: Detect if user is logged in]]
  1. [[Action composition|Advanced: Action composition]]
  1. [[Without Authorization|Advanced: Without Authorization]]
+ 1. [[Asynchronous Support|Advanced: Asynchronous Support]]
 1. [[Notes: Pure Stateless vs Stateful implementation]]
 1. [[How to run to sample application|How-to-run-to-sample-application]]
 1. [[Cache & distributed servers]]
