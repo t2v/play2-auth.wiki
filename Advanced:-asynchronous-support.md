@@ -44,3 +44,11 @@ trait Messages extends Controller with AsyncAuth with AuthConfigImpl {
 }
 ```
 
+### Resolver
+
+Please add resolver into your Build.scala
+
+```scala
+resolvers += "Sonatype Snapshots"  at "https://oss.sonatype.org/content/repositories/snapshots"
+```
+
