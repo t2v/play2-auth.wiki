@@ -24,7 +24,7 @@ That's it. No big deal.
 
 ### Old Style
 
-If you use old style ( that `Auth` trait was used ), you can use `AsyncAuth` insted of `Auth`.
+If you use old style ( that `Auth` trait was used ), you can use `AsyncAuth` instead of `Auth`.
 
 ```scala
 trait Messages extends Controller with AsyncAuth with AuthConfigImpl {
