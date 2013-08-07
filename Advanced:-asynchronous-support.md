@@ -2,7 +2,7 @@
 
 This feature is available since 0.10
 
-You can use asynchronous libraries ( for example: [ReactiveMongo](http://reactivemongo.org/), [ScalikeJDBC-Async](https://github.com/seratch/scalikejdbc-async), and so on ) for User resolver.
+You can use asynchronous libraries ( for example: [ReactiveMongo](http://reactivemongo.org/), [ScalikeJDBC-Async](https://github.com/seratch/scalikejdbc-async), and so on ) for User resolver and Authorizer.
 
 ```scala
 trait AuthConfigImpl extends AuthConfig {
