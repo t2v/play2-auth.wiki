@@ -15,6 +15,9 @@ Pull Request
 - [pedrofurla](https://github.com/pedrofurla)
 - [custommonkey](https://github.com/custommonkey)
 - [stevegk](https://github.com/stevegk)
+-  ivar.abrahamsen 
+- [tototoshi](https://github.com/tototoshi)
+- [xuwei-k](https://github.com/xuwei-k)
 
 Issue Report or Feedback
 ------------------------
