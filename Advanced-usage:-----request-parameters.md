@@ -11,7 +11,7 @@ trait AuthConfigImpl extends AuthConfig {
 
   // Other setup is omitted. 
 
-  type Authority = User => Boolean
+  type Authority = User => Future[Boolean]
 
   def authorize(user: User, authority: Authority): Boolean = authority(user)
 
@@ -21,8 +21,8 @@ trait AuthConfigImpl extends AuthConfig {
 ```scala
 object Application extends Controller with AuthElement with AuthConfigImpl {
 
-  private def sameAuthor(messageId: Int)(account: Account): Boolean =
-    Message.getAuther(messageId) == account
+  private def sameAuthor(messageId: Int)(account: Account): Future[Boolean] =
+    Message.getAutherAsync(messageId).map(_ == account)
 
   def edit(messageId: Int) = StackAction(AuthorityKey -> sameAuthor(messageId)) { implicit request =>
     val user = loggedIn
